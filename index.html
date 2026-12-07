@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shourya Patel, computer science portfolio</title>
+    <meta
+      name="description"
+      content="Shourya Patel is a high school student building software for research and robotics."
+    />
+    <meta name="theme-color" content="#f5f5f5" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      // Hides the title for its entrance. If the app script never boots, show it anyway.
+      document.documentElement.classList.add("intro-pending");
+      setTimeout(() => document.documentElement.classList.remove("intro-pending"), 4000);
+    </script>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#work">Skip to work</a>
+
+    <header class="bar">
+      <div class="bar-start">
+        <button type="button" class="bar-button" popovertarget="index-panel">Index</button>
+        <span class="bar-section" id="current-section">/01&ensp;Intro</span>
+      </div>
+      <a class="bar-name" href="#intro">SP/CS Portfolio</a>
+      <button type="button" class="bar-button bar-grid" id="grid-toggle" aria-pressed="false">
+        Grid
+      </button>
+    </header>
+
+    <nav class="index-panel" id="index-panel" popover aria-label="Index">
+      <a href="#intro"><span>Intro</span><span>P.01</span></a>
+      <a href="#work"><span>Work</span><span>P.02</span></a>
+      <a href="#contact"><span>Contact</span><span>P.03</span></a>
+    </nav>
+
+    <main>
+      <section class="hero" id="intro" data-section="/01&ensp;Intro">
+        <h1 class="title">
+          <span class="sr-only">Shourya Patel, computer science</span>
+          <span class="title-part" aria-hidden="true"><span>S</span><span>P</span><span>/</span></span>
+          <span class="title-part" aria-hidden="true"><span>C</span><span>S</span></span>
+        </h1>
+
+        <nav class="hero-index" aria-label="Sections">
+          <a href="#intro"><span>Intro</span><span>P.01</span></a>
+          <a href="#work"><span>Work</span><span>P.02</span></a>
+          <a href="#contact"><span>Contact</span><span>P.03</span></a>
+        </nav>
+
+        <div class="facts">
+          <p>Shourya Patel</p>
+          <p>Computer science</p>
+          <p>High school student</p>
+          <p>Open to internships</p>
+        </div>
+
+        <div class="lower">
+          <p class="year">2025-2026</p>
+
+          <div class="statement">
+            <div class="statement-text">
+              <p>
+                I am a high school student who builds software for research and robotics. This fall
+                I modeled RNA structures and helped build the website for our iGEM project. I also
+                write robot control code in Java for FIRST Robotics Team 3749.
+              </p>
+              <p>
+                Since June I have been studying what goes along with trust in AI, using 49,191
+                records and machine learning models. I want to work where I can write code, dig into
+                data and help lead a team.
+              </p>
+            </div>
+            <a class="portfolio-link" href="#work">
+              Portfolio
+              <svg viewBox="0 0 40 40" aria-hidden="true">
+                <path d="M3 3 36 36M36 5v31H5" />
+              </svg>
+            </a>
+          </div>
+
+          <button type="button" class="art" id="art" aria-label="Change the shape in the artwork">
+            <canvas aria-hidden="true"></canvas>
+          </button>
+        </div>
+      </section>
+
+      <section class="section" id="work" data-section="/02&ensp;Work">
+        <h2>Work</h2>
+
+        <!-- projects -->
+      </section>
+
+      <section class="section contact" id="contact" data-section="/03&ensp;Contact">
+        <h2>Contact</h2>
+        <dl class="contact-list">
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:adroit.shourya@gmail.com">adroit.shourya@gmail.com</a></dd>
+          </div>
+          <div>
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/shouryap4132">shouryap4132</a></dd>
+          </div>
+          <div>
+            <dt>LinkedIn</dt>
+            <dd><a href="https://www.linkedin.com/in/shourya-patel-2548763a3/">Shourya Patel</a></dd>
+          </div>
+          <div>
+            <dt>Resume</dt>
+            <dd><a href="/shourya-patel-resume.pdf">Open the PDF</a></dd>
+          </div>
+        </dl>
+        <a class="back-to-top" href="#intro">Back to intro</a>
+      </section>
+    </main>
+
+    <div class="grid-overlay" id="grid-overlay" aria-hidden="true" hidden>
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

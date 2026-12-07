@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Shourya Patel, Resume</title>
+    <meta name="author" content="Shourya Patel" />
+    <link rel="stylesheet" href="../node_modules/@fontsource-variable/inter-tight/index.css" />
+    <style>
+      @page {
+        size: letter;
+        margin: 0.5in 0.6in;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        max-width: 7.3in;
+        margin-inline: auto;
+        color: #1a1a1a;
+        font: 400 10pt/1.38 "Inter Tight Variable", Arial, sans-serif;
+        font-variant-ligatures: none;
+      }
+      a {
+        color: inherit;
+        text-decoration: underline;
+        text-decoration-color: #999;
+        text-underline-offset: 2px;
+      }
+      h1 {
+        font-size: 31pt;
+        font-weight: 500;
+        letter-spacing: -0.035em;
+        line-height: 1;
+      }
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 18pt;
+        margin-top: 7pt;
+      }
+      h2 {
+        margin-top: 12pt;
+        padding-top: 6pt;
+        border-top: 1px solid #1a1a1a;
+        font-size: 12.5pt;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        line-height: 1.2;
+      }
+      .entry {
+        margin-top: 6pt;
+        break-inside: avoid;
+      }
+      .head {
+        display: flex;
+        justify-content: space-between;
+        gap: 16pt;
+      }
+      h3 {
+        font-size: inherit;
+        font-weight: 650;
+      }
+      h3 span {
+        font-weight: 400;
+      }
+      .date {
+        flex: none;
+      }
+      ul {
+        padding-left: 11pt;
+      }
+      li {
+        margin-top: 1.5pt;
+      }
+      .skills p {
+        margin-top: 3pt;
+      }
+      b {
+        font-weight: 650;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Shourya Patel</h1>
+    <div class="contact">
+      <span>San Diego, CA</span>
+      <a href="mailto:adroit.shourya@gmail.com">adroit.shourya@gmail.com</a>
+      <a href="https://github.com/shouryap4132">github.com/shouryap4132</a>
+      <a href="https://www.linkedin.com/in/shourya-patel-2548763a3/">linkedin.com/in/shourya-patel-2548763a3</a>
+    </div>
+
+    <h2>Education</h2>
+    <div class="entry head">
+      <h3>Del Norte High School<span>, San Diego, CA</span></h3>
+      <p class="date">Expected graduation 2029</p>
+    </div>
+
+    <h2>Research and Engineering</h2>
+    <div class="entry">
+      <div class="head">
+        <h3>FluoroSplice, iGEM 2026<span>, modeling and software, team DelNorte-SD</span></h3>
+        <p class="date">Sep 2026 to Nov 2026</p>
+      </div>
+      <ul>
+        <li>Modeled RNA structures in Python with ViennaRNA for a fluorescent sensor designed to detect exon skipping.</li>
+        <li>Rebuilt a teammate's cell-counting app as Exon-Skip Reporter Studio, a Flask platform for RNA folding, equilibrium modeling and fluorescence image analysis, covered by 85 automated tests.</li>
+        <li>Helped develop the team wiki and an educational web app with React and TypeScript.</li>
+        <li>Built <a href="https://shouryap4132.github.io/dna-helix-studio/">DNA Helix Studio</a>, a Three.js tool that lets teammates restyle the wiki's 3D helix without editing code.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="head">
+        <h3>FIRST Robotics Competition<span>, software, Team Optix 3749</span></h3>
+        <p class="date">Oct 2025 to present</p>
+      </div>
+      <ul>
+        <li>Develop robot control software in Java with WPILib, working on swerve drive, localization and sensors.</li>
+        <li>Use AdvantageKit for logging and telemetry, and Choreo to plan autonomous paths.</li>
+        <li>Helped raise about $3,300 for robotics hardware.</li>
+        <li>Recognized as the team's Rookie of the Year.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="head">
+        <h3>Trust in AI Among Developers<span>, research project</span></h3>
+        <p class="date">Jun 2026 to present</p>
+      </div>
+      <ul>
+        <li>Study which developer characteristics best predict trust in AI output, using 49,191 responses to the 2025 Stack Overflow Developer Survey.</li>
+        <li>Converted 172 survey columns into 671 model-ready features with pandas.</li>
+        <li>Developed logistic regression, random forest and XGBoost models, checked with five-fold cross-validation and interpreted with SHAP values.</li>
+      </ul>
+    </div>
+
+    <h2>Projects</h2>
+    <div class="entry">
+      <div class="head">
+        <h3><a href="https://github.com/shouryap4132/student-mentoring/tree/showcase">Student Mentoring</a><span>, React, TypeScript, Supabase</span></h3>
+        <p class="date">Apr 2026 to Oct 2026</p>
+      </div>
+      <ul>
+        <li>Designed and built a peer tutoring platform on my own, with separate dashboards for students, tutors and leadership.</li>
+        <li>Added tutor requests, messaging, notifications and volunteer hour logging.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="head">
+        <h3>Pothole Detection<span>, Python, computer vision</span></h3>
+        <p class="date">May 2025 to Aug 2025</p>
+      </div>
+      <ul>
+        <li>Developed a pothole detector to help people with visual impairments, in the Better Minds AI/ML program.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="head">
+        <h3>Lumen<span>, Swift, SwiftUI, in development</span></h3>
+        <p class="date">Jun 2026 to present</p>
+      </div>
+      <ul>
+        <li>Designing an iPad note-taking app that keeps notes on the device and connects them in a graph.</li>
+      </ul>
+    </div>
+
+    <h2>Skills</h2>
+    <div class="skills">
+      <p><b>Languages:</b> Python, Java, TypeScript, JavaScript, Swift, C++</p>
+      <p><b>Web and apps:</b> React, Three.js, Flask, Supabase, Tailwind CSS, SwiftUI</p>
+      <p><b>Data and science:</b> pandas, scikit-learn, XGBoost, SHAP, ViennaRNA</p>
+      <p><b>Robotics:</b> WPILib, AdvantageKit, Choreo</p>
+    </div>
+  </body>
+</html>

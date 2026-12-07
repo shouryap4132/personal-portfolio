@@ -1,0 +1,202 @@
+{
+  "owner": "Shourya Patel",
+  "last_updated": "2026-12-06",
+  "projects": [
+    {
+      "id": "igem-fluorosplice",
+      "name": "FluoroSplice - iGEM 2026",
+      "title": "FluoroSplice",
+      "kind": "iGEM 2026, synthetic biology",
+      "summary": "A synthetic biology project to detect exon skipping in RNA. The sensor is designed so that the target RNA sets off a molecular assembly and a fluorescent signal.",
+      "category": ["Research", "Computational Biology", "Software Engineering"],
+      "start_date": "2026-09",
+      "end_date": "2026-11",
+      "status": "Completed",
+      "description": "A synthetic biology project investigating exon-skipping detection using Catalytic Hairpin Assembly (CHA) and the Broccoli fluorescent aptamer. The system uses RNA target recognition to initiate molecular assembly and produce a fluorescent signal.",
+      "skills": ["Python", "Computational Biology", "RNA Modeling", "Software Development", "Web Development", "UI/UX Design", "Technical Documentation", "Scientific Research", "Team Collaboration"],
+      "technologies": ["Python", "ViennaRNA", "React", "TypeScript"],
+      "contributions": [
+        "Computational RNA structure modeling",
+        "Project website and iGEM wiki development",
+        "Educational web application development",
+        "Software tools supporting the project",
+        "Technical documentation"
+      ],
+      "links": {
+        "team": "https://2026.igem.wiki/delnorte-sd/",
+        "helix": "https://shouryap4132.github.io/dna-helix-studio/",
+        "github": null
+      }
+    },
+    {
+      "id": "ai-trust-research",
+      "name": "AI Trust and Adoption Research",
+      "title": "Trust in AI",
+      "kind": "Research, data science",
+      "summary": "A study of what goes along with trust in artificial intelligence, from experience and country to job role and adoption, based on 49,191 real-world records.",
+      "category": ["Research", "Artificial Intelligence", "Data Science"],
+      "start_date": "2026-06",
+      "end_date": null,
+      "status": "Active",
+      "description": "An empirical research investigation studying relationships between trust in artificial intelligence and factors such as user experience, country, professional role, and AI adoption. Analyzes 49,191 real-world records using statistical and machine learning approaches.",
+      "skills": ["Python", "Data Analysis", "Statistical Modeling", "Machine Learning", "Data Visualization", "Research Methodology", "Model Evaluation", "Explainable AI"],
+      "technologies": ["Python", "Scikit-learn", "XGBoost", "SHAP", "Pandas"],
+      "contributions": [
+        "Analyzed 49,191 real-world data rows",
+        "Investigated AI trust and adoption patterns",
+        "Developed Logistic Regression, Random Forest, and XGBoost models",
+        "Applied five-fold cross-validation",
+        "Used SHAP for model interpretability"
+      ],
+      "links": {
+        "github": null,
+        "paper": null
+      }
+    },
+    {
+      "id": "frc-robotics",
+      "name": "FIRST Robotics Competition - Team 3749",
+      "title": "FIRST Robotics, Team 3749",
+      "kind": "Robotics, engineering",
+      "summary": "Robot control software in Java for Team Optix, along with work on the swerve drivetrain, sensors and fundraising. Recognized as the team's Rookie of the Year.",
+      "category": ["Robotics", "Engineering", "Software Development", "Leadership"],
+      "start_date": "2025-10",
+      "end_date": null,
+      "status": "Active",
+      "description": "Participation in FIRST Robotics Competition through Team Optix 3749, involving competitive robot development, programming, drivetrain systems, sensor integration, fundraising, and engineering team responsibilities.",
+      "skills": ["Java", "Robotics Programming", "Control Systems", "Mechanical Engineering", "Sensor Integration", "Autonomous Navigation", "Debugging", "Team Collaboration", "Project Management", "Fundraising"],
+      "technologies": ["WPILib", "AdvantageKit", "Choreo", "Pigeon 2.0", "CANcoder", "REV Spark", "Kraken Motors"],
+      "contributions": [
+        "Developed robot control software using WPILib Java",
+        "Worked with swerve drivetrain systems",
+        "Worked with robot localization and sensor integration",
+        "Used AdvantageKit for logging and telemetry",
+        "Worked with Choreo for autonomous path planning"
+      ],
+      "achievements": ["Robotics Team Rookie of the Year recognition"],
+      "links": {
+        "github": null
+      }
+    },
+    {
+      "id": "student-mentoring",
+      "name": "Student Mentoring",
+      "kind": "Web application",
+      "summary": "A web platform I built for high school students to tutor each other. It shut down because school club policy did not allow online meetings, and we are now working on in-person ones.",
+      "category": ["Software Engineering", "Education"],
+      "start_date": "2026-04",
+      "end_date": "2026-10",
+      "status": null,
+      "description": "A peer tutoring platform with separate dashboards for students, tutors and the leadership team. This was sadly shut down because of club policies at our school that would not let us hold zoom meetings with students over the internet. We are working on to help setup meetings that are inperson. However this project was a great learning experience in web development, database design and software architecture.",
+      "skills": ["Web Development", "Database Design"],
+      "technologies": ["React", "TypeScript", "Supabase", "Tailwind CSS"],
+      "contributions": [
+        "Separate dashboards for students, tutors and leadership",
+        "Tutor search, requests and session history",
+        "Volunteer hour logging",
+        "Messaging, notifications and announcements"
+      ],
+      "links": {
+        "github": "https://github.com/shouryap4132/student-mentoring/tree/showcase",
+        "demo": "https://mentorlyx.vercel.app/"
+      }
+    },
+    {
+      "id": "pothole-detection",
+      "name": "AI-Powered Pothole Detection",
+      "title": "Pothole Detection",
+      "kind": "Computer vision, accessibility",
+      "summary": "Computer vision that spots potholes, meant to help people with visual impairments. Made during the Better Minds AI/ML certification program.",
+      "category": ["Artificial Intelligence", "Machine Learning", "Computer Vision", "Accessibility"],
+      "start_date": "2025-05",
+      "end_date": "2025-08",
+      "status": "Completed",
+      "description": "An AI and computer vision project developed through the Better Minds AI/ML certification program. Focused on detecting potholes to improve road awareness and accessibility for people with visual impairments.",
+      "skills": ["Python", "Artificial Intelligence", "Machine Learning", "Computer Vision", "Image Processing", "Accessibility-Focused Design", "Applied Problem Solving"],
+      "technologies": ["Python", "Computer Vision Libraries"],
+      "contributions": [
+        "Developed a pothole detection solution",
+        "Applied machine learning and computer vision techniques",
+        "Explored AI applications for accessibility challenges"
+      ],
+      "links": {
+        "github": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "cell-identifier",
+      "name": "Cell-Identifier - Computer Vision Software",
+      "title": "Exon-Skip Reporter Studio",
+      "kind": "Scientific software, iGEM",
+      "summary": "A web app for checking our iGEM sensor design, from RNA folding to fluorescence images. I rebuilt it from Cell-Identifier, a cell-counting app by a teammate last year.",
+      "category": ["Software Engineering", "Computer Vision", "Artificial Intelligence", "iGEM"],
+      "start_date": "2026-09",
+      "end_date": "2026-11",
+      "status": "Completed / Development Phase",
+      "description": "A computer vision application designed to identify and count cells from images and generate images based on specified parameters. Work focused on improving the existing repository, software quality, user interface, and potential relevance to the FluoroSplice iGEM project.",
+      "skills": ["Python", "OpenCV", "Computer Vision", "Image Processing", "Software Architecture", "UI/UX Design", "Frontend Development", "Problem Solving"],
+      "technologies": ["Python", "Flask", "ViennaRNA", "JavaScript"],
+      "contributions": [
+        "Restructured the original Flask app into separate science, imaging and web modules",
+        "Added RNA folding and equilibrium modeling with ViennaRNA",
+        "Added fluorescence measurement with background correction and CSV export",
+        "Built a structure explorer, a figure studio and a verification dashboard",
+        "Covered the code with 85 automated tests"
+      ],
+      "links": {
+        "original": "https://github.com/delnorte-sd/Cell-Identifier",
+        "changed": "https://github.com/shouryap4132/exon-skip-reporter-studio"
+      }
+    },
+    {
+      "id": "lumen",
+      "name": "Lumen - iPad Note-Taking Application",
+      "title": "Lumen",
+      "kind": "iPad app, product design",
+      "summary": "A note-taking app for iPad, designed to keep notes on the device and connect them in a graph, with AI to help organize them.",
+      "category": ["Software Engineering", "Product Development", "UI/UX Design", "Artificial Intelligence"],
+      "start_date": "2026-06",
+      "end_date": null,
+      "status": "Active / Development",
+      "description": "An iPad-focused note-taking application designed around a local-first architecture, intelligent note organization, and a graph-based knowledge system. The product aims to combine flexible note-taking with AI-assisted workflows and interconnected knowledge management.",
+      "skills": ["Swift", "SwiftUI", "Product Design", "UI/UX Design", "Software Architecture", "Database Design", "AI Integration", "Application Development"],
+      "technologies": ["Swift", "SwiftUI", "Xcode", "Supabase", "Gemini API"],
+      "contributions": [
+        "Developed the product concept and feature roadmap",
+        "Planned graph-based note organization",
+        "Designed a local-first architecture",
+        "Explored AI integration",
+        "Planned cloud synchronization and document export"
+      ],
+      "links": {
+        "github": null,
+        "demo": null
+      }
+    },
+    {
+      "id": "autonomous-slash",
+      "name": "Autonomous Slash - RC Vehicle Research Platform",
+      "title": "Autonomous Slash",
+      "kind": "Robotics, embedded systems",
+      "summary": "A plan to turn a Traxxas Slash RC car into a self-driving research platform that follows a track by camera. Now at the design stage.",
+      "category": ["Robotics", "Autonomous Systems", "Computer Vision", "Embedded Systems"],
+      "start_date": "2026-11",
+      "end_date": null,
+      "status": "Active / Development",
+      "description": "An independent engineering project exploring the transformation of a Traxxas Slash 4x4 VXL RC vehicle into an autonomous research platform. The proposed system explores autonomous navigation, computer vision, real-time control, telemetry, and vehicle performance optimization.",
+      "skills": ["Python", "C++", "Embedded Systems", "Robotics", "Control Theory", "Computer Vision", "Electronics", "CAD", "Mechanical Design", "Data Analysis"],
+      "technologies": ["Traxxas Slash 4x4 VXL", "ESP32-S3", "Raspberry Pi", "IMU", "Wheel Encoders", "PID Controllers", "Camera Systems"],
+      "contributions": [
+        "Developed the autonomous vehicle concept",
+        "Planned sensor and electronics integration",
+        "Explored control architecture",
+        "Investigated computer vision-based track following",
+        "Planned telemetry and vehicle performance experiments"
+      ],
+      "links": {
+        "github": null
+      }
+    }
+  ]
+}
