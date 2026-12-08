@@ -19,6 +19,7 @@ try {
 
 playIntro();
 trackSections();
+keepOpenedProjectInView();
 setUpIndex();
 setUpGrid();
 if (artwork) setUpArtwork(artwork);
@@ -65,6 +66,23 @@ function trackSections() {
   // Opening a project moves everything below it, so measure the sections again.
   const remeasure = gsap.delayedCall(0.2, () => ScrollTrigger.refresh()).pause();
   new ResizeObserver(() => remeasure.restart(true)).observe(find("#work"));
+}
+
+/**
+ * Opening a project closes the one that was open. When that one is further up, everything below
+ * it slides up, so stop the clicked heading from sliding under the header.
+ */
+function keepOpenedProjectInView() {
+  const header = find(".bar");
+  find("#work").addEventListener("click", (event) => {
+    const summary = (event.target as HTMLElement).closest("summary");
+    if (!summary) return;
+    const hold = () => {
+      const hidden = summary.getBoundingClientRect().top - header.offsetHeight;
+      if (hidden < 0) window.scrollBy({ top: hidden, behavior: "instant" });
+    };
+    gsap.to({}, { duration: 0.5, onUpdate: hold }); // Slightly longer than the CSS transition.
+  });
 }
 
 function setUpIndex() {

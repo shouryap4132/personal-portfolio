@@ -46,7 +46,7 @@ function renderProject(project, index) {
   const row = (label, value) => `<div><dt>${label}</dt><dd>${value}</dd></div>`;
 
   return `
-        <details class="project" id="${escape(project.id)}"${index === 0 ? " open" : ""}>
+        <details class="project" name="work" id="${escape(project.id)}"${index === 0 ? " open" : ""}>
           <summary>
             <h3>${escape(project.title ?? project.name)}</h3>
             <p class="project-summary">${escape(project.summary ?? project.description)}</p>
