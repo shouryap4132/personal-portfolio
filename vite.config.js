@@ -8,6 +8,7 @@ import { defineConfig, normalizePath } from "vite";
  *
  * The page shows, in file order: title (or name), summary (or description), kind,
  * dates, contributions, achievements, technologies and any link that is not null.
+ * Projects listed under "parts" appear inside the project they belong to.
  */
 
 const dataFile = fileURLToPath(new URL("./src/projects.json", import.meta.url));
@@ -19,6 +20,7 @@ const linkNames = {
   demo: "Open the live site",
   helix: "DNA Helix Studio, made for the wiki",
   original: "The original Cell-Identifier",
+  changed: "My rebuilt version on GitHub",
 };
 
 const escape = (text) =>
@@ -41,21 +43,11 @@ function dates({ start_date: start, end_date: end, status }) {
   return `Started ${month(start)}`;
 }
 
-function renderProject(project, index) {
+function renderDetails(project) {
   const links = Object.entries(project.links ?? {}).filter(([, url]) => url);
   const row = (label, value) => `<div><dt>${label}</dt><dd>${value}</dd></div>`;
 
-  return `
-        <details class="project" name="work" id="${escape(project.id)}"${index === 0 ? " open" : ""}>
-          <summary>
-            <h3>${escape(project.title ?? project.name)}</h3>
-            <p class="project-summary">${escape(project.summary ?? project.description)}</p>
-            <div class="project-meta">
-              <p>${escape(project.kind ?? project.category.join(", "))}</p>
-              <p>${dates(project)}</p>
-            </div>
-          </summary>
-          <div class="project-more">
+  return `<div class="project-more">
             <ul>
               ${project.contributions.map((item) => `<li>${escape(item)}</li>`).join("\n              ")}
             </ul>
@@ -68,14 +60,40 @@ function renderProject(project, index) {
                   row(
                     "Links",
                     links
-                      .map(([key, url]) => `<a href="${escape(url)}">${linkNames[key] ?? escape(key)}</a>`)
+                      .map(([key, url]) => `<a href="${escape(url)}" target="_blank" rel="noopener">${linkNames[key] ?? escape(key)}</a>`)
                       .join("<br />"),
                   ),
               ]
                 .filter(Boolean)
                 .join("\n              ")}
             </dl>
-          </div>
+          </div>`;
+}
+
+function renderPart(part) {
+  return `
+          <section class="project-part" id="${escape(part.id)}">
+            <div class="project-part-head">
+              <h4>${escape(part.title ?? part.name)}</h4>
+              <p class="project-summary">${escape(part.summary ?? part.description)}</p>
+              <p>${escape(part.kind ?? part.category.join(", "))}</p>
+            </div>
+            ${renderDetails(part)}
+          </section>`;
+}
+
+function renderProject(project, index) {
+  return `
+        <details class="project" name="work" id="${escape(project.id)}"${index === 0 ? " open" : ""}>
+          <summary>
+            <h3>${escape(project.title ?? project.name)}</h3>
+            <p class="project-summary">${escape(project.summary ?? project.description)}</p>
+            <div class="project-meta">
+              <p>${escape(project.kind ?? project.category.join(", "))}</p>
+              <p>${dates(project)}</p>
+            </div>
+          </summary>
+          ${renderDetails(project)}${(project.parts ?? []).map(renderPart).join("")}
         </details>`;
 }
 

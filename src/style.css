@@ -98,6 +98,7 @@ button {
 .lower,
 .project summary,
 .project-more,
+.project-part-head,
 .contact {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -436,6 +437,22 @@ button {
   padding-bottom: 0.5em;
 }
 
+/* A smaller project that was part of this one. Its line starts at the second column. */
+.project-part-head {
+  padding-block: 1rem clamp(1.25rem, 1.8vw, 2.25rem);
+  background: linear-gradient(var(--rule), var(--rule)) no-repeat right top /
+    calc((200% - var(--gutter)) / 3) 1px;
+  line-height: 1.3;
+}
+
+.project-part h4 {
+  margin: 0;
+  font-weight: inherit;
+  font-size: clamp(1.25rem, 1.5vw, 2rem);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
 dt {
   color: var(--quiet);
 }
@@ -560,6 +577,7 @@ dt {
 
   .project summary,
   .project-more,
+  .project-part-head,
   .contact {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 1rem;
@@ -571,6 +589,10 @@ dt {
 
   .project-more ul {
     grid-column: 1;
+  }
+
+  .project-part-head {
+    background-size: 100% 1px;
   }
 
   .contact {

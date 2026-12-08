@@ -3,6 +3,31 @@
   "last_updated": "2026-12-06",
   "projects": [
     {
+      "id": "frc-robotics",
+      "name": "FIRST Robotics Competition - Team 3749",
+      "title": "FIRST Robotics, Team 3749",
+      "kind": "Robotics, engineering",
+      "summary": "Robot control software in Java for Team Optix, along with work on the swerve drivetrain, sensors and fundraising. Recognized as the team's Rookie of the Year.",
+      "category": ["Robotics", "Engineering", "Software Development", "Leadership"],
+      "start_date": "2025-10",
+      "end_date": null,
+      "status": "Active",
+      "description": "Participation in FIRST Robotics Competition through Team Optix 3749, involving competitive robot development, programming, drivetrain systems, sensor integration, fundraising, and engineering team responsibilities.",
+      "skills": ["Java", "Robotics Programming", "Control Systems", "Mechanical Engineering", "Sensor Integration", "Autonomous Navigation", "Debugging", "Team Collaboration", "Project Management", "Fundraising"],
+      "technologies": ["WPILib", "AdvantageKit", "Choreo", "Pigeon 2.0", "CANcoder", "REV Spark", "Kraken Motors"],
+      "contributions": [
+        "Developed robot control software using WPILib Java",
+        "Worked with swerve drivetrain systems",
+        "Worked with robot localization and sensor integration",
+        "Used AdvantageKit for logging and telemetry",
+        "Worked with Choreo for autonomous path planning"
+      ],
+      "achievements": ["Robotics Team Rookie of the Year recognition"],
+      "links": {
+        "github": null
+      }
+    },
+    {
       "id": "igem-fluorosplice",
       "name": "FluoroSplice - iGEM 2026",
       "title": "FluoroSplice",
@@ -26,7 +51,34 @@
         "team": "https://2026.igem.wiki/delnorte-sd/",
         "helix": "https://shouryap4132.github.io/dna-helix-studio/",
         "github": null
-      }
+      },
+      "parts": [
+        {
+          "id": "cell-identifier",
+          "name": "Cell-Identifier - Computer Vision Software",
+          "title": "Exon-Skip Reporter Studio",
+          "kind": "Scientific software, iGEM",
+          "summary": "A web app for checking our iGEM sensor design, from RNA folding to fluorescence images. I rebuilt it from Cell-Identifier, a cell-counting app by a teammate last year.",
+          "category": ["Software Engineering", "Computer Vision", "Artificial Intelligence", "iGEM"],
+          "start_date": "2026-09",
+          "end_date": "2026-11",
+          "status": "Completed / Development Phase",
+          "description": "A computer vision application designed to identify and count cells from images and generate images based on specified parameters. Work focused on improving the existing repository, software quality, user interface, and potential relevance to the FluoroSplice iGEM project.",
+          "skills": ["Python", "OpenCV", "Computer Vision", "Image Processing", "Software Architecture", "UI/UX Design", "Frontend Development", "Problem Solving"],
+          "technologies": ["Python", "Flask", "ViennaRNA", "JavaScript"],
+          "contributions": [
+            "Restructured the original Flask app into separate science, imaging and web modules",
+            "Added RNA folding and equilibrium modeling with ViennaRNA",
+            "Added fluorescence measurement with background correction and CSV export",
+            "Built a structure explorer, a figure studio and a verification dashboard",
+            "Covered the code with 85 automated tests"
+          ],
+          "links": {
+            "original": "https://github.com/delnorte-sd/Cell-Identifier",
+            "changed": "https://github.com/shouryap4132/exon-skip-reporter-studio"
+          }
+        }
+      ]
     },
     {
       "id": "ai-trust-research",
@@ -51,31 +103,6 @@
       "links": {
         "github": null,
         "paper": null
-      }
-    },
-    {
-      "id": "frc-robotics",
-      "name": "FIRST Robotics Competition - Team 3749",
-      "title": "FIRST Robotics, Team 3749",
-      "kind": "Robotics, engineering",
-      "summary": "Robot control software in Java for Team Optix, along with work on the swerve drivetrain, sensors and fundraising. Recognized as the team's Rookie of the Year.",
-      "category": ["Robotics", "Engineering", "Software Development", "Leadership"],
-      "start_date": "2025-10",
-      "end_date": null,
-      "status": "Active",
-      "description": "Participation in FIRST Robotics Competition through Team Optix 3749, involving competitive robot development, programming, drivetrain systems, sensor integration, fundraising, and engineering team responsibilities.",
-      "skills": ["Java", "Robotics Programming", "Control Systems", "Mechanical Engineering", "Sensor Integration", "Autonomous Navigation", "Debugging", "Team Collaboration", "Project Management", "Fundraising"],
-      "technologies": ["WPILib", "AdvantageKit", "Choreo", "Pigeon 2.0", "CANcoder", "REV Spark", "Kraken Motors"],
-      "contributions": [
-        "Developed robot control software using WPILib Java",
-        "Worked with swerve drivetrain systems",
-        "Worked with robot localization and sensor integration",
-        "Used AdvantageKit for logging and telemetry",
-        "Worked with Choreo for autonomous path planning"
-      ],
-      "achievements": ["Robotics Team Rookie of the Year recognition"],
-      "links": {
-        "github": null
       }
     },
     {
@@ -122,31 +149,6 @@
       "links": {
         "github": null,
         "demo": null
-      }
-    },
-    {
-      "id": "cell-identifier",
-      "name": "Cell-Identifier - Computer Vision Software",
-      "title": "Exon-Skip Reporter Studio",
-      "kind": "Scientific software, iGEM",
-      "summary": "A web app for checking our iGEM sensor design, from RNA folding to fluorescence images. I rebuilt it from Cell-Identifier, a cell-counting app by a teammate last year.",
-      "category": ["Software Engineering", "Computer Vision", "Artificial Intelligence", "iGEM"],
-      "start_date": "2026-09",
-      "end_date": "2026-11",
-      "status": "Completed / Development Phase",
-      "description": "A computer vision application designed to identify and count cells from images and generate images based on specified parameters. Work focused on improving the existing repository, software quality, user interface, and potential relevance to the FluoroSplice iGEM project.",
-      "skills": ["Python", "OpenCV", "Computer Vision", "Image Processing", "Software Architecture", "UI/UX Design", "Frontend Development", "Problem Solving"],
-      "technologies": ["Python", "Flask", "ViennaRNA", "JavaScript"],
-      "contributions": [
-        "Restructured the original Flask app into separate science, imaging and web modules",
-        "Added RNA folding and equilibrium modeling with ViennaRNA",
-        "Added fluorescence measurement with background correction and CSV export",
-        "Built a structure explorer, a figure studio and a verification dashboard",
-        "Covered the code with 85 automated tests"
-      ],
-      "links": {
-        "original": "https://github.com/delnorte-sd/Cell-Identifier",
-        "changed": "https://github.com/shouryap4132/exon-skip-reporter-studio"
       }
     },
     {
